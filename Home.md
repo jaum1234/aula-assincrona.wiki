@@ -14,7 +14,8 @@ Dessa forma, eles estão presentes em funções como inserir ou excluir um item;
 
 ### Linked Lists: 
 
-`class Node(object):
+```python
+class Node(object):
     """
     This is a Node class.
     """
@@ -73,7 +74,7 @@ l.display_list()
 print()
 l.delete_duplicates()
 l.display_list()
-`
+```
 
 ### Stacks:
 
