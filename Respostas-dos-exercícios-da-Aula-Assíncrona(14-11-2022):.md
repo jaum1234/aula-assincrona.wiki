@@ -79,6 +79,7 @@ l.display_list()
 ### Queues:
 
 ### Trees:
+```python
 class Node:
 
     def __init__(self, chave):
@@ -135,6 +136,6 @@ if __name__ == '__main__':
     k = 4
 
     printar(raiz)
-
+```
 
 ### Hash Tables:
