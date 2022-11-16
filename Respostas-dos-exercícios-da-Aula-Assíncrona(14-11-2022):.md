@@ -10,6 +10,7 @@ Dessa forma, eles estão presentes em funções como inserir ou excluir um item;
  
 ### Array:
 
+
 ### Linked Lists: 
 
 ```python
